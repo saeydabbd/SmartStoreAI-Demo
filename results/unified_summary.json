@@ -1,0 +1,266 @@
+{
+  "duration_sec": 297.0,
+  "data_stats": {
+    "fact_sale_rows": 1799836,
+    "unique_transactions": 900000,
+    "multi_item_baskets": 599820,
+    "multi_item_basket_pct": 66.65,
+    "inventory_rows": 846000,
+    "stores_count": 50,
+    "products_count": 470,
+    "brands_count": 46,
+    "date_range": "2023-01-01 -> 2025-12-31",
+    "total_revenue": 884513806.47,
+    "total_profit": 165396613.47,
+    "profit_margin_pct": 18.7,
+    "online_share_pct": 62.26
+  },
+  "model_1_forecaster": {
+    "file": "smartstore_forecaster.joblib",
+    "winner": "ExtraTrees (Log-Ratio)",
+    "ensemble_weights": {
+      "Ridge": 0.6,
+      "RandomForest": 0.0,
+      "ExtraTrees": 0.0,
+      "HistGB_MAE": 0.4
+    },
+    "comparison_table": [
+      {
+        "Model": "HistGB Raw (No Detrend)",
+        "MAE": 12.211,
+        "RMSE": 15.576,
+        "WAPE_pct": 24.94,
+        "Accuracy_pct": 75.06,
+        "R2": 0.2331
+      },
+      {
+        "Model": "Baseline (4W Moving Avg)",
+        "MAE": 7.478,
+        "RMSE": 9.648,
+        "WAPE_pct": 15.27,
+        "Accuracy_pct": 84.73,
+        "R2": 0.7057
+      },
+      {
+        "Model": "Ridge (Log-Ratio)",
+        "MAE": 6.496,
+        "RMSE": 8.391,
+        "WAPE_pct": 13.27,
+        "Accuracy_pct": 86.73,
+        "R2": 0.7774
+      },
+      {
+        "Model": "RandomForest (Log-Ratio)",
+        "MAE": 6.576,
+        "RMSE": 8.517,
+        "WAPE_pct": 13.43,
+        "Accuracy_pct": 86.57,
+        "R2": 0.7707
+      },
+      {
+        "Model": "ExtraTrees (Log-Ratio)",
+        "MAE": 6.464,
+        "RMSE": 8.357,
+        "WAPE_pct": 13.2,
+        "Accuracy_pct": 86.8,
+        "R2": 0.7793
+      },
+      {
+        "Model": "HistGB-MAE (Log-Ratio)",
+        "MAE": 7.121,
+        "RMSE": 9.191,
+        "WAPE_pct": 14.54,
+        "Accuracy_pct": 85.46,
+        "R2": 0.733
+      },
+      {
+        "Model": "Smart Ensemble (Log-Ratio)",
+        "MAE": 6.616,
+        "RMSE": 8.555,
+        "WAPE_pct": 13.51,
+        "Accuracy_pct": 86.49,
+        "R2": 0.7687
+      }
+    ],
+    "top_features": [
+      {
+        "feature": "week_of_year",
+        "importance": 0.0197
+      },
+      {
+        "feature": "trend_4v12",
+        "importance": 0.009
+      },
+      {
+        "feature": "ratio_4v12",
+        "importance": 0.0078
+      },
+      {
+        "feature": "week_cos",
+        "importance": 0.0016
+      },
+      {
+        "feature": "week_sin",
+        "importance": 0.0013
+      },
+      {
+        "feature": "mkt_trend_4v12",
+        "importance": 0.0005
+      },
+      {
+        "feature": "month",
+        "importance": 0.0003
+      },
+      {
+        "feature": "yoy_growth_ratio",
+        "importance": 0.0003
+      },
+      {
+        "feature": "ratio_lag2",
+        "importance": 0.0002
+      },
+      {
+        "feature": "ratio_lag1_vs_lag2",
+        "importance": 0.0001
+      },
+      {
+        "feature": "online_share",
+        "importance": 0.0001
+      },
+      {
+        "feature": "weekend_share",
+        "importance": 0.0
+      }
+    ],
+    "reorder_risk_counts": {
+      "low": 470
+    }
+  },
+  "model_2_recommender": {
+    "file": "smartstore_recommender.joblib",
+    "metrics": {
+      "catalog_size": 470,
+      "category_precision_at_5_pct": 98.0,
+      "subcategory_precision_at_5_pct": 91.83,
+      "total_strong_rules": 27932,
+      "copurchase_coverage_pct": 88.3,
+      "cross_category_rules_pct": 83.39,
+      "max_lift": 2.655
+    },
+    "samples": [
+      {
+        "source_product_id": 1,
+        "source_name": "Philips 55PUT7630/98 55'' UHD Smart Led TV",
+        "source_price": 327.68,
+        "similar_content_top3": [
+          {
+            "product_id": 10,
+            "name": "Philips 65PUT7630/98 65'' UHD Smart Led TV",
+            "similarity": 0.849
+          },
+          {
+            "product_id": 8,
+            "name": "Philips 50PUT7630/98 50'' UHD Smart Led TV",
+            "similarity": 0.697
+          },
+          {
+            "product_id": 7,
+            "name": "Philips 43PUT7630/98 43'' UHD Smart Led TV",
+            "similarity": 0.697
+          }
+        ],
+        "bought_together_top3": [
+          {
+            "consequent_id": 267,
+            "consequent_name": "Samsung Galaxy S25 FE Jetblack",
+            "co_occurrence": 48,
+            "confidence_pct": 1.08,
+            "lift": 2.22
+          },
+          {
+            "consequent_id": 99,
+            "consequent_name": "HP 15 Core i3-1315U Natural Silver B1AL2EA",
+            "co_occurrence": 45,
+            "confidence_pct": 1.01,
+            "lift": 2.091
+          },
+          {
+            "consequent_id": 38,
+            "consequent_name": "Xiaomi TV A Pro 55 2026",
+            "co_occurrence": 45,
+            "confidence_pct": 1.01,
+            "lift": 2.024
+          }
+        ]
+      },
+      {
+        "source_product_id": 101,
+        "source_name": "HP VICTUS Ryzen 5-7640HS Mica Silver",
+        "source_price": 1544.39,
+        "similar_content_top3": [
+          {
+            "product_id": 87,
+            "name": "HP VICTUS Ryzen 5-7640HS Mica Silver",
+            "similarity": 1.0
+          },
+          {
+            "product_id": 115,
+            "name": "HP VICTUS Core i7-14650HX Blue",
+            "similarity": 0.822
+          },
+          {
+            "product_id": 102,
+            "name": "HP VICTUS Core i7-14650HX Blue",
+            "similarity": 0.822
+          }
+        ],
+        "bought_together_top3": []
+      },
+      {
+        "source_product_id": 251,
+        "source_name": "EZVIZ CB8 Battery-Powered Pan & Tilt",
+        "source_price": 168.79,
+        "similar_content_top3": [
+          {
+            "product_id": 254,
+            "name": "EZVIZ H6c Pro Pan & Tilt Smart Home Camera",
+            "similarity": 0.629
+          },
+          {
+            "product_id": 256,
+            "name": "EZVIZ H9c Dual Dual-Lens Pan & Tilt (4 MP outdoor)",
+            "similarity": 0.618
+          },
+          {
+            "product_id": 255,
+            "name": "EZVIZ H3c Wi-Fi Smart Home Camera (5mp)",
+            "similarity": 0.567
+          }
+        ],
+        "bought_together_top3": [
+          {
+            "consequent_id": 446,
+            "consequent_name": "Ninja Foodi Power Nutri Blender 3-in-1 with Smart Torque & Auto-iQ 1200W - CB350UK",
+            "co_occurrence": 39,
+            "confidence_pct": 1.05,
+            "lift": 2.489
+          },
+          {
+            "consequent_id": 55,
+            "consequent_name": "Xiaomi L43M6-6AEU 43” 4k smart TV",
+            "co_occurrence": 36,
+            "confidence_pct": 0.97,
+            "lift": 2.362
+          },
+          {
+            "consequent_id": 374,
+            "consequent_name": "BUGANI BS12303 BRIEF PRO BLUE ORANGE",
+            "co_occurrence": 35,
+            "confidence_pct": 0.94,
+            "lift": 2.298
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,471 @@
+product_id,units_sold,roll_4w_mean,unit_cost,unit_price,product_name,brand_name,category_id,product_segment,inv_closing_total,inv_zero_stock_stores,predicted_next_week_demand,safety_stock,required_4w_stock,recommended_order_qty,risk_level
+453,167.0,168.0,1500.0,2264.25,Philips Series 4400 Fully automatic espresso machine,Philips,10,Flagship,2791,0,140.3,36,598,0,low
+126,168.0,165.0,2900.0,3698.65,"LG gram Pro 17 Inch, Thin and Lightweight Laptop, Windows 11 Home, Intel Ultra 7, 32GB RAM, 2TB",LG,2,Flagship,3067,0,138.5,35,589,0,low
+64,161.0,169.25,3500.0,4003.5,LG 77 Inch Class OLED evo AI G5 4K Smart TV 2025 with Supplied Wall Mount,LG,1,Flagship,2713,0,137.7,35,586,0,low
+125,143.0,153.0,3200.0,4116.82,"LG gram Pro 16 Inch, Thin and Lightweight Laptop, Windows 11 Home, Intel Ultra 9, 32GB RAM, 2TB",LG,2,Flagship,2965,0,134.9,34,574,0,low
+128,117.0,149.25,1900.0,2257.5,"LG gram Pro 16 Inch OLED Thin and Lightweight Laptop, Intel Ultra 7 processor, Windows 11 Home,",LG,2,Flagship,2863,0,133.9,34,570,0,low
+123,151.0,149.25,2800.0,3639.65,"LG gram Pro 16 Inch, Thin and Lightweight Laptop, Windows 11 Home, Intel Ultra 7, 32GB RAM, 2TB",LG,2,Flagship,2774,0,132.3,34,564,0,low
+191,153.0,160.5,1940.0,2322.98,BenQ Home Cinema Smart PROJECTOR W4000i 4K,BenQ,2,Flagship,2537,0,132.0,33,561,0,low
+127,131.0,148.5,3300.0,4005.12,"LG gram Pro 17 Inch, Thin and Lightweight Laptop, Windows 11 Home, Intel Ultra 9, 32GB RAM, 2TB",LG,2,Flagship,3016,0,130.4,33,555,0,low
+42,155.0,159.5,1870.0,2118.39,Sony 65A 80L 65” Oled smart Tv,Sony,1,Flagship,2948,0,129.2,33,550,0,low
+37,152.0,145.25,3110.0,3485.05,Hisense HE100L5 100” Laser TV 4K smart,Hisense,1,Flagship,2548,0,128.0,32,544,0,low
+38,72.0,69.0,370.0,435.36,Xiaomi TV A Pro 55 2026,Xiaomi,1,Mid Tier,2398,0,60.2,16,257,0,low
+133,85.0,67.5,310.0,369.95,"LENOVO D32Q-20 32"" QHD MONITOR",Lenovo,2,Mid Tier,2209,0,59.2,15,252,0,low
+22,63.0,66.5,390.0,475.19,Samsung QE55Q7FAAUXMU 55'' QLed TV,Samsung,1,Mid Tier,2272,0,58.3,15,249,0,low
+443,63.0,65.75,250.0,339.67,Ninja Detect Power Blender & Processor Pro TB401UK,Ninja Kitchen,10,Mid Tier,2175,0,58.2,15,248,0,low
+41,66.0,65.75,470.0,563.67,Sony 50X75K 50'' 4K Smart Android Led TV,Sony,1,Mid Tier,2147,0,58.1,15,248,0,low
+224,81.0,68.0,530.0,738.59,Canon EOS 2000D (24 MP) Double IS/DC,Canon,4,Mid Tier,2205,0,58.1,15,248,0,low
+10,87.0,67.0,470.0,557.75,Philips 65PUT7630/98 65'' UHD Smart Led TV,Philips,1,Mid Tier,2212,0,57.6,15,246,0,low
+46,86.0,66.0,360.0,433.31,Hisense 55U7WF 55'' Uled 4K Smart TV,Hisense,1,Mid Tier,2078,0,57.4,15,245,0,low
+108,80.0,70.75,540.0,673.04,Acer Aspire Laptop Core i7 1165G7 Silver,Acer,2,Mid Tier,2320,0,57.1,15,244,0,low
+116,70.0,64.0,470.0,579.26,Dell Inspiron 3530 CORE i3 BLACK,Dell,2,Mid Tier,2267,0,57.0,15,243,0,low
+114,68.0,67.75,560.0,710.4,Dell Inspiron 3530 CORE i5 BLACK,Dell,2,Mid Tier,2117,0,56.8,15,243,0,low
+468,66.0,69.25,250.0,377.96,Ninja Foodi 9-in-1 Multi-Cooker 6L OP350UK,Ninja Kitchen,10,Mid Tier,2334,0,56.7,15,242,0,low
+140,67.0,64.5,500.0,608.36,"Samsung 28"" Odyssey G7 UHD monitor",Samsung,2,Mid Tier,2189,0,56.6,15,242,0,low
+97,67.0,71.0,540.0,676.18,Acer Aspire Laptop Core i7 1165G7 Silver,Acer,2,Mid Tier,2175,0,56.5,15,241,0,low
+466,55.0,69.0,250.0,387.06,"Ninja Speedi 12-in-1 Multi-Cooker, Air Fryer & Slow Cooker - Cyber Space ON500UKCYD",Ninja Kitchen,10,Mid Tier,2167,0,56.3,15,241,0,low
+24,65.0,72.5,360.0,424.68,"Toshiba 55C350NN 55"" 4k SMART Led Tv",Toshiba,1,Mid Tier,2180,0,56.2,15,240,0,low
+229,78.0,69.25,530.0,760.06,Canon EOS R100 + RF-S 18-45 IS STM EU26 Mirrorless,Canon,4,Mid Tier,2263,0,56.2,15,240,0,low
+405,71.0,68.25,250.0,314.35,Pioneer S62W Active Subwoofer,Pioneer,7,Mid Tier,2292,0,56.2,15,240,0,low
+442,51.0,65.25,250.0,336.57,Ninja Detect Power Blender & Processor Pro Cyber Space TB401UKCYD,Ninja Kitchen,10,Mid Tier,2177,0,56.2,15,240,0,low
+106,75.0,65.25,470.0,581.74,Acer Extensa Laptop Core i5 1235U Grey,Acer,2,Mid Tier,2282,0,56.1,15,240,0,low
+18,66.0,66.0,300.0,354.03,Samsung UE50U8000FUXMU 50'' Led TV,Samsung,1,Mid Tier,2039,0,56.0,14,238,0,low
+73,80.0,65.25,590.0,711.38,Acer Aspire Lite 16 AL16-52P-59PP (Light Silver) AL16-52P-510H,Acer,2,Mid Tier,2129,0,55.9,14,238,0,low
+59,75.0,65.0,300.0,349.57,Hisense 58A6H-58A53FXVT 58'' 4K Smart TV,Hisense,1,Mid Tier,2222,0,55.8,14,238,0,low
+190,73.0,66.25,360.0,458.39,BenQ Portable Smart Projector GV30,BenQ,2,Mid Tier,2266,0,55.8,14,238,0,low
+201,60.0,63.75,280.0,355.35,Sony HT-S400 Sound bar 2.1 channel 330W,Sony,3,Mid Tier,2209,0,55.8,14,238,0,low
+296,62.0,67.75,530.0,624.09,Huawei MatePad 12X With M-Pencil,Huawei,6,Mid Tier,2302,0,55.8,14,238,0,low
+35,67.0,68.5,500.0,587.82,"Toshiba 65C350NN 65"" 4k SMART Led Tv",Toshiba,1,Mid Tier,2227,0,55.7,14,237,0,low
+113,84.0,69.0,400.0,465.33,Dell Inspiron 3520 Silver Core i5 11 Gen,Dell,2,Mid Tier,2265,0,55.6,14,237,0,low
+129,53.0,63.25,480.0,564.21,LENOVO IdeaPad S300 Intel Core i5-1235U 82RK00RNUE,Lenovo,2,Mid Tier,2361,0,55.6,14,237,0,low
+287,80.0,63.5,670.0,766.86,iPhone 15 128GB Black,Apple,6,Mid Tier,2276,0,55.6,14,237,0,low
+1,68.0,65.5,280.0,327.68,Philips 55PUT7630/98 55'' UHD Smart Led TV,Philips,1,Mid Tier,2279,0,55.5,14,236,0,low
+200,67.0,65.5,340.0,439.45,Sony HT-S40R 600W Real 5.1 Ch Dolby Sound Bar,Sony,3,Mid Tier,2157,0,55.5,14,236,0,low
+66,64.0,65.0,350.0,422.02,LG 55 Inch Class UHD Series 4K UHD TV with webOS 24,LG,1,Mid Tier,2287,0,55.4,14,236,0,low
+118,67.0,71.25,330.0,415.61,Dell Inspiron 3520 Intel Core i3 1215U Silver,Dell,2,Mid Tier,2203,0,55.4,14,236,0,low
+44,70.0,70.5,280.0,333.37,Samsung UA55AU7000UXKE 55'' LED TV,Samsung,1,Mid Tier,2041,0,55.3,14,236,0,low
+57,65.0,65.5,280.0,341.22,Hisense 55A6H-55A53FXVT 55'' 4K Smart TV,Hisense,1,Mid Tier,2289,0,55.3,14,236,0,low
+414,71.0,60.0,530.0,597.51,Oculus Meta Quest 3 VR 512GB,Meta,8,Mid Tier,2282,0,55.3,14,236,0,low
+192,73.0,71.25,370.0,475.47,BenQ Portable Smart Projector GV11,BenQ,2,Mid Tier,2159,0,55.1,14,235,0,low
+196,67.0,65.75,390.0,512.86,Samsung HW-S800B Sound Bar,Samsung,3,Mid Tier,2143,0,55.1,14,235,0,low
+416,60.0,67.5,380.0,510.27,Philips Airfryer 4000 Series Stacked Dual Basket Airfryer,Philips,10,Mid Tier,2236,0,54.9,14,234,0,low
+444,76.0,66.5,250.0,356.86,Ninja Deluxe Black & Copper Detect Power Blender & Processor Pro TB401UKDBCP,Ninja Kitchen,10,Mid Tier,2179,0,54.9,14,234,0,low
+58,61.0,69.0,280.0,329.81,Samsung TU50CU7105KXXC 50'' Led TV,Samsung,1,Mid Tier,2313,0,54.8,14,234,0,low
+431,70.0,66.25,250.0,366.16,Ninja Double Stack XL 2-Level Air Fryer with Smart Cook System 9.5L​ Cyber Space SL451UKCYD,Ninja Kitchen,10,Mid Tier,2254,0,54.8,14,234,0,low
+72,68.0,61.0,640.0,762.66,HP 15 Core i5-1334U Natural Silver B1XD1EA,HP,2,Mid Tier,2307,0,54.7,14,233,0,low
+96,70.0,63.5,250.0,313.43,Acer Aspire Laptop Celeron N4500 Silver,Acer,2,Mid Tier,2112,0,54.7,14,233,0,low
+2,63.0,64.25,310.0,372.46,Samsung UE55U8000FUXMU 55'' Led TV,Samsung,1,Mid Tier,2170,0,54.6,14,233,0,low
+111,71.0,69.75,450.0,528.72,HP 15 Core i3-1315U Natural Silver B1AL2EA,HP,2,Mid Tier,2145,0,54.6,14,233,0,low
+136,60.0,65.5,280.0,356.84,"LENOVO LEGION R27FC-30 27"" FHD CURVED MONITOR",Lenovo,2,Mid Tier,2348,0,54.6,14,233,0,low
+99,71.0,53.25,450.0,528.12,HP 15 Core i3-1315U Natural Silver B1AL2EA,HP,2,Mid Tier,2232,0,54.5,14,232,0,low
+425,64.0,64.75,480.0,705.26,Philips 7000 Series Airfryer Combi 8.3L and Food Thermometer,Philips,10,Mid Tier,2108,0,54.5,14,232,0,low
+40,60.0,64.25,470.0,565.74,"Hisense 65U6K 65"" Qled Smart Tv",Hisense,1,Mid Tier,2285,0,54.4,14,232,0,low
+76,65.0,64.5,580.0,729.14,DELL 15 Platinum Silver Intel Core i5-1334U,Dell,2,Mid Tier,2206,0,54.4,14,232,0,low
+79,61.0,61.75,530.0,685.01,Acer Aspire Go Intel Core i5-13420H,Acer,2,Mid Tier,2180,0,54.4,14,232,0,low
+267,62.0,62.5,530.0,593.31,Samsung Galaxy S25 FE Jetblack,Samsung,6,Mid Tier,2118,0,54.4,14,232,0,low
+177,81.0,65.75,60.0,74.43,COOLER MASTER MM731 HYBRID GAMING MOUSE,Cooler Master,2,Low,2089,0,54.3,14,232,0,low
+74,62.0,60.75,500.0,578.98,DELL 15 Platinum Silver Intel Core 3 100U,Dell,2,Mid Tier,2174,0,54.2,14,231,0,low
+91,75.0,63.75,470.0,567.77,Acer Extensa Laptop Core i5 1235U Grey,Acer,2,Mid Tier,2181,0,54.2,14,231,0,low
+93,49.0,65.25,330.0,383.93,Huawei MATEBOOK D 15 Core i7 MYSTIC SILVER,Huawei,2,Mid Tier,2076,0,54.2,14,231,0,low
+458,52.0,55.75,275.0,422.35,Philips All-in-One Cooker All-in-One Cooker Pressurized,Philips,10,Mid Tier,2216,0,54.2,14,231,0,low
+12,57.0,61.75,280.0,327.61,"Hisense 55A6N 55"" 4K Smart Led TV",Hisense,1,Mid Tier,2138,0,54.1,14,231,0,low
+34,57.0,61.25,300.0,360.95,Hisense 50E7H 50” Qled Smart Tv,Hisense,1,Mid Tier,2326,0,54.1,14,231,0,low
+89,57.0,62.75,620.0,786.79,Acer Swift 14'' Intel Core i5-1335U,Acer,2,Mid Tier,2207,0,54.1,14,231,0,low
+435,61.0,63.5,250.0,375.13,Ninja Foodi MAX Dual Zone Air Fryer AF400UK,Ninja Kitchen,10,Mid Tier,2245,0,54.1,14,231,0,low
+16,70.0,65.25,300.0,344.65,"Hisense 58A6N 58"" 4K Smart Led TV",Hisense,1,Mid Tier,2273,0,54.0,14,230,0,low
+289,60.0,70.25,440.0,499.35,iPhone 13 mini 512GB Blue,Apple,6,Mid Tier,2252,0,54.0,14,230,0,low
+297,78.0,68.5,370.0,417.75,Huawei MatePad 11.5 New Premium Set with M-Penci,Huawei,6,Mid Tier,2284,0,54.0,14,230,0,low
+411,54.0,61.5,500.0,540.29,Nintendo Switch 2,Nintendo,8,Mid Tier,2194,0,53.9,14,230,0,low
+31,69.0,68.0,500.0,603.24,Xiaomi TV A Pro 65 2026,Xiaomi,1,Mid Tier,2201,0,53.8,14,230,0,low
+61,55.0,61.25,390.0,438.0,Hisense 65A6H/65A53FXVT 65'' 4K Smart TV,Hisense,1,Mid Tier,2191,0,53.8,14,230,0,low
+202,61.0,61.75,250.0,351.02,Sony HTS20R Sound Bar,Sony,3,Mid Tier,2265,0,53.8,14,230,0,low
+203,62.0,66.75,420.0,534.22,Sony HT-S500RF 1000W Real 5.1 Ch Dolby Sound Bar,Sony,3,Mid Tier,2356,0,53.8,14,230,0,low
+209,70.0,67.0,220.0,303.01,Hisense AX5100G 5.1 Channel 340W Sound Bar With Subwoofer,Hisense,3,Mid Tier,2173,0,53.8,14,230,0,low
+324,57.0,62.25,260.0,311.99,Huawei Watch GT 5 Pro Ceramic White 42mm,Huawei,6,Mid Tier,2205,0,53.8,14,230,0,low
+400,57.0,56.25,620.0,761.07,Sony HCDSHAKEX10D Home Music System,Sony,7,Mid Tier,2268,0,53.8,14,230,0,low
+95,68.0,64.75,370.0,437.42,HP Pavilion Laptop 15-eg3146nia Core™ i5 1335U,HP,2,Mid Tier,2329,0,53.7,14,229,0,low
+14,56.0,59.5,610.0,737.5,Samsung TU70U8005FUXXC 70'' Led TV,Samsung,1,Mid Tier,2340,0,53.6,14,229,0,low
+26,63.0,59.75,300.0,344.28,"Toshiba 50C350NN 50"" 4k SMART Led Tv",Toshiba,1,Mid Tier,2178,0,53.6,14,229,0,low
+104,69.0,66.5,390.0,483.34,Acer Aspire Lite 14 Laptop - Core i3 N300 AL14-31P-37XQ,Acer,2,Mid Tier,2194,0,53.6,14,229,0,low
+121,52.0,69.25,480.0,609.82,VAIO Business Ultrabook SE14 Core i7 Gray,Vaio,2,Mid Tier,2095,0,53.6,14,229,0,low
+178,63.0,62.5,20.0,25.78,COOLER MASTER NOTEPAL U2 PLUS V2 DUAL FAN,Cooler Master,2,Low,2008,0,53.6,14,229,0,low
+105,68.0,66.75,370.0,467.32,Acer Extensa Laptop Core i3 1215U Grey,Acer,2,Mid Tier,2156,0,53.5,14,228,0,low
+303,80.0,69.0,400.0,436.36,Huawei MatePad Pro Midnight Grey,Huawei,6,Mid Tier,2175,0,53.5,14,228,0,low
+367,75.0,64.75,60.0,70.74,Baseus Eli Sport 1 Open-Ear Tws Earbuds A Green A00064400641-00,Baseus,7,Low,2054,0,53.5,14,228,0,low
+387,59.0,64.5,440.0,539.44,Sonos Move 2 Smart Portable Speaker - Black (S17),Sonos,7,Mid Tier,2142,0,53.5,14,228,0,low
+269,49.0,61.25,450.0,491.13,Huawei Nova 14 Pro Blue,Huawei,6,Mid Tier,2264,0,53.4,14,228,0,low
+426,70.0,65.25,300.0,412.61,Philips Premium Airfryer XXL,Philips,10,Mid Tier,2150,0,53.4,14,228,0,low
+429,60.0,66.25,250.0,339.82,Philips Airfryer 5000 Series XXL Connected,Philips,10,Mid Tier,2252,0,53.4,14,228,0,low
+130,54.0,68.25,370.0,453.54,Asus Notebook Expertbook I5 8GB 512GB,Asus,2,Mid Tier,2162,0,53.3,14,228,0,low
+386,51.0,57.5,420.0,493.55,Marshall Woburn III Bluetooth Speaker Cream,Marshall,7,Mid Tier,2122,0,53.3,14,228,0,low
+467,61.0,62.75,300.0,423.58,"Ninja Combi 12-in-1 Multi-Cooker, Oven & Air Fryer SFP700UK",Ninja Kitchen,10,Mid Tier,2114,0,53.3,14,228,0,low
+220,60.0,55.75,60.0,78.34,Canyon CND-DVR10 Car Video Recorder,Canyon,4,Low,2066,0,53.1,14,227,0,low
+409,69.0,64.5,580.0,668.09,SONY PLAYSTATION 5 SLIM,Sony,8,Mid Tier,2127,0,53.0,14,226,0,low
+459,57.0,66.75,75.0,110.56,Philips Rice Cooker 3000 Series Mini Rice Cooker 0.54L,Philips,10,Low,2101,0,53.0,14,226,0,low
+141,78.0,68.25,140.0,180.51,"Samsung Business Monitor 24"" Ips",Samsung,2,Entry Level,1938,0,52.9,14,226,0,low
+451,65.0,67.5,600.0,797.7,Ninja Luxe Café Premier Espresso Machine - Black ES601UKBK,Ninja Kitchen,10,Mid Tier,2206,0,52.9,14,226,0,low
+145,64.0,60.25,470.0,550.72,"COOLER MASTER MONITOR GM34-CWQ2 34"" 2K 180Hz",Cooler Master,2,Mid Tier,2312,0,52.8,14,226,0,low
+382,72.0,67.5,420.0,493.71,MARSHALL WOBURN III BT SPEAKER BLACK,Marshall,7,Mid Tier,2204,0,52.8,14,226,0,low
+465,74.0,63.5,300.0,440.29,Ninja Foodi 11-in-1 SmartLid Multi-Cooker 6L OL550UK,Ninja Kitchen,10,Mid Tier,2144,0,52.8,14,226,0,low
+301,63.0,61.5,280.0,324.89,Samsung Galaxy Tab S6 Lite,Samsung,6,Mid Tier,2124,0,52.7,14,225,0,low
+403,67.0,62.75,360.0,421.1,Sony MHC-M40D High Power Audio System with DVD,Sony,7,Mid Tier,2304,0,52.7,14,225,0,low
+32,63.0,63.0,620.0,729.76,Samsung UE65U8000FUXMU 65'' Led TV,Samsung,1,Mid Tier,2173,0,52.6,14,225,0,low
+60,55.0,56.5,300.0,362.65,Samsung TU55CU7105KXXC 55'' Led TV,Samsung,1,Mid Tier,2236,0,52.6,14,225,0,low
+270,61.0,65.75,70.0,78.92,Samsung Galaxy A05 64GB Green,Samsung,6,Low,1914,0,52.6,14,225,0,low
+285,69.0,66.75,540.0,591.41,Samsung Galaxy Z Flip5 Cream,Samsung,6,Mid Tier,2217,0,52.6,14,225,0,low
+302,62.0,63.5,620.0,710.36,"Samsung Tab X716B, S9 5G, Gray, 128GB",Samsung,6,Mid Tier,2211,0,52.6,14,225,0,low
+36,58.0,68.25,620.0,743.33,Samsung QE65Q7FAAUXMU 65'' Led TV,Samsung,1,Mid Tier,2213,0,52.5,14,224,0,low
+266,81.0,59.75,530.0,589.1,Samsung Galaxy S25 FE Dark Blue,Samsung,6,Mid Tier,2090,0,52.5,14,224,0,low
+463,49.0,58.25,225.0,334.73,Philips Viva Collection All-in-One Multicooker,Philips,10,Mid Tier,2149,0,52.5,14,224,0,low
+90,53.0,58.0,370.0,433.3,Acer Extensa Laptop Core i3 1215U Grey,Acer,2,Mid Tier,2194,0,52.4,14,224,0,low
+92,71.0,59.25,280.0,358.95,"Asus ExpertBook P1511CJA-I58256G2R Grey Notebook 15.6"" WXGA HD",Asus,2,Mid Tier,2216,0,52.4,14,224,0,low
+100,63.0,61.75,540.0,626.67,HUAWEI D 14 i3 3-1215U/8G/512GB,Huawei,2,Mid Tier,2252,0,52.4,14,224,0,low
+206,62.0,62.75,420.0,538.15,Sonos Beam Gen2 Compact Smart Soundbar - Black (S14),Sonos,3,Mid Tier,2290,0,52.4,14,224,0,low
+309,70.0,67.25,170.0,200.6,Samsung Galaxy Watch FE 40mm Black,Samsung,6,Entry Level,1987,0,52.4,14,224,0,low
+419,72.0,64.0,210.0,314.6,Philips 2000 Series Airfryer 2000 series 6.2L (Silver),Philips,10,Mid Tier,2178,0,52.4,14,224,0,low
+410,58.0,61.0,400.0,470.55,XBOX One Xbox One S Console 1TB,Microsoft,8,Mid Tier,2211,0,52.3,14,224,0,low
+418,62.0,64.5,280.0,373.91,Philips 3000 Series Airfryer 7.2L,Philips,10,Mid Tier,2229,0,52.3,14,224,0,low
+180,54.0,65.75,20.0,24.62,COOLER MASTER MP511 GAMING MOUSE PAD L,Cooler Master,2,Low,1955,0,52.2,14,223,0,low
+306,73.0,67.0,300.0,335.55,Huawei Mate Pad Papermatte 11.5 With Cover,Huawei,6,Mid Tier,2198,0,52.2,14,223,0,low
+254,69.0,63.5,30.0,39.38,EZVIZ H6c Pro Pan & Tilt Smart Home Camera,EZVIZ,5,Low,1910,0,52.1,14,223,0,low
+417,69.0,62.0,330.0,459.89,Philips 3000 Series Airfryer Dual Basket,Philips,10,Mid Tier,2319,0,52.1,14,223,0,low
+253,67.0,63.25,40.0,51.35,Xiaomi Outdoor Camera AW200,Xiaomi,5,Low,2086,0,52.0,13,221,0,low
+62,59.0,59.25,370.0,429.01,Samsung TU65CU7105KXXC 65'' Led TV,Samsung,1,Mid Tier,2198,0,51.9,13,221,0,low
+381,61.0,60.75,400.0,499.79,JBL-SPK-Boombox 3 BLK,JBL,7,Mid Tier,2069,0,51.9,13,221,0,low
+385,58.0,60.5,330.0,424.83,SONY BT Speakers Black SRS-XG500/BCS,Sony,7,Mid Tier,2305,0,51.9,13,221,0,low
+77,59.0,56.75,320.0,377.82,Acer Aspire Lite 14 AAL14-31P-C3LL Pure Silver,Acer,2,Mid Tier,2303,0,51.8,13,221,0,low
+469,65.0,57.0,240.0,364.67,Ninja Foodi 8-in-1 Flip Mini Oven SP101UK,Ninja Kitchen,10,Mid Tier,2195,0,51.8,13,221,0,low
+20,62.0,62.5,390.0,451.55,"Hisense 65A6N 65"" 4K Smart Led TV",Hisense,1,Mid Tier,2217,0,51.6,13,220,0,low
+23,56.0,64.5,360.0,404.45,"Hisense 55U6K 55"" Qled Smart Tv",Hisense,1,Mid Tier,2206,0,51.5,13,219,0,low
+107,57.0,57.75,250.0,297.51,Acer Aspire Laptop Celeron N4500 Silver,Acer,2,Entry Level,2007,0,51.5,13,219,0,low
+183,78.0,64.25,20.0,24.91,ORICO USB-C Hub 8-in-1,Orico,2,Low,2072,0,51.5,13,219,0,low
+464,64.0,61.0,250.0,377.68,Ninja Foodi MAX 15-in-1 SmartLid Multi-Cooker with Smart Cook System 7.5L OL750UK,Ninja Kitchen,10,Mid Tier,2075,0,51.5,13,219,0,low
+470,60.0,61.75,280.0,364.35,Ninja Foodi 10-in-1 Multifunction Oven DT200UK,Ninja Kitchen,10,Mid Tier,2152,0,51.5,13,219,0,low
+142,68.0,61.5,160.0,184.11,"MSI G255F Gaming Monitor 24.5"" FHD 180Hz",MSI,2,Entry Level,1987,0,51.4,13,219,0,low
+424,86.0,64.75,180.0,240.44,Philips 2000 Series Airfryer 2000 series 6.2L (Silver),Philips,10,Entry Level,1993,0,51.4,13,219,0,low
+260,70.0,62.25,10.0,13.52,Baseus Intelligent T2 Anti-Loss Device White Zlfdqt2-02,Baseus,5,Low,2166,0,51.3,13,219,0,low
+307,69.0,65.5,300.0,335.6,Huawei Matepad 11.5 2025 with Keyboard,Huawei,6,Mid Tier,2348,0,51.3,13,219,0,low
+29,51.0,57.5,390.0,458.54,Sony 43X75K 43'' 4K Smart Android Led TV,Sony,1,Mid Tier,2345,0,51.1,13,218,0,low
+251,59.0,58.5,120.0,168.79,EZVIZ CB8 Battery-Powered Pan & Tilt,EZVIZ,5,Entry Level,2076,0,51.1,13,218,0,low
+408,61.0,61.5,580.0,650.02,Sony Playstion 5 Slim Disc Version,Sony,8,Mid Tier,2279,0,51.1,13,218,0,low
+39,59.0,62.75,110.0,132.77,Hisense 32A4H 32'' Smart HD Ready Led TV,Hisense,1,Low,1930,0,51.0,13,217,0,low
+188,71.0,57.75,50.0,59.26,Logitech G502 Hero High Performance Gaming Mouse,Logitech,2,Low,1847,0,51.0,13,217,0,low
+204,68.0,61.25,310.0,396.97,"Philips TAB7908/10 Soundbar 5.1.2 , 740W",Philips,3,Mid Tier,2284,0,50.9,13,217,0,low
+340,62.0,61.25,10.0,11.66,Sony Headphone White MDR-EX15APWZE,Sony,7,Low,1974,0,50.8,13,217,0,low
+347,56.0,62.0,50.0,60.12,Baseus Airnora 2 True Wireless Earphones G Orange NGTW320207,Baseus,7,Low,2058,0,50.8,13,217,0,low
+88,76.0,57.25,250.0,298.76,LENOVO IdeaPad S100 Intel® Celeron® N4020 82V700KAUE,Lenovo,2,Entry Level,2007,0,50.7,13,216,0,low
+339,52.0,54.5,60.0,70.78,Baseus Eli Sport 1 Open-Ear Tws Earbuds Black A00064400121-00,Baseus,7,Low,1953,0,50.6,13,216,0,low
+184,65.0,57.25,20.0,23.28,Logitech M350S Pebble 2 Bluetooth Mouse Graphite,Logitech,2,Low,1972,0,50.4,13,215,0,low
+205,68.0,59.5,80.0,115.99,"Philips TAB4208/98 Soundbar 2.0 HDMI ARC, 60W",Philips,3,Low,1941,0,50.4,13,215,0,low
+363,65.0,60.0,40.0,49.63,Philips Wireless Headphone ANC Black TAH6506BK,Philips,7,Low,1987,0,50.4,13,215,0,low
+6,67.0,57.0,310.0,353.46,Samsung QE50Q7FAAUXMU 50'' Led TV,Samsung,1,Mid Tier,2214,0,50.3,13,215,0,low
+157,80.0,56.25,20.0,25.47,Baseus I-Wok Series Usb Light Pro Black Asymmetric Light Source Screen Hanging Dgiwk-P01,Baseus,2,Low,2019,0,50.3,13,215,0,low
+158,49.0,61.75,30.0,36.78,Baseus K01b Wireless Tri-Mode Keyboard Gray B00955504833-00,Baseus,2,Low,2109,0,50.3,13,215,0,low
+318,60.0,66.25,160.0,175.98,Huawei Watch Fit 4 Pro Black,Huawei,6,Entry Level,1894,0,50.3,13,215,0,low
+152,62.0,63.25,30.0,38.62,COOLER MASTER ERGOSTAND IV,Cooler Master,2,Low,1883,0,50.2,13,214,0,low
+233,67.0,58.5,10.0,13.87,Baseus Heyo Camera Detector Black Fmhy000001,Baseus,4,Low,1884,0,50.2,13,214,0,low
+294,62.0,65.25,510.0,564.26,Apple Iphone 14 128GB,Apple,6,Mid Tier,2220,0,50.2,13,214,0,low
+389,72.0,61.0,140.0,176.06,Sony BT Speakers Black SRS-XE300/BCE,Sony,7,Entry Level,2061,0,50.2,13,214,0,low
+272,65.0,62.0,80.0,94.5,Samsung Galaxy A06 64GB Black,Samsung,6,Low,2053,0,50.1,13,214,0,low
+345,43.0,63.0,110.0,135.67,Cambridge Audio Melomania M100 Wireless Earbuds,Cambridge,7,Low,2006,0,50.1,13,214,0,low
+326,52.0,62.25,310.0,340.52,HUAWEI Watch D2 Black,Huawei,6,Mid Tier,2265,0,50.0,13,213,0,low
+343,62.0,62.25,90.0,104.01,Huawei Freeclip Rose Gold & Free HUAWEI Health Scale,Huawei,7,Low,2006,0,50.0,13,213,0,low
+83,60.0,56.0,620.0,797.3,Huawei Matebook D16,Huawei,2,Mid Tier,2289,0,49.9,13,213,0,low
+176,62.0,61.75,20.0,23.82,ORICO Type-C Multifunction Docking Station,Orico,2,Low,1945,0,49.9,13,213,0,low
+359,55.0,53.75,30.0,35.23,Cooler Master CH331 USB Gaming Headphone,Cooler Master,7,Low,1991,0,49.9,13,213,0,low
+421,73.0,64.25,125.0,175.43,Philips 2000 Series Airfryer 2000 series 3.2L,Philips,10,Entry Level,2018,0,49.9,13,213,0,low
+333,68.0,60.25,20.0,23.83,Sony Headphone Black WI-C100/BZE,Sony,7,Low,1988,0,49.8,13,213,0,low
+11,74.0,59.5,230.0,276.29,Hisense 43A6N 43” UHD Smart Led TV,Hisense,1,Entry Level,1996,0,49.7,13,212,0,low
+51,60.0,61.0,190.0,227.92,"JVC LT-55N775M 55"" UHD SMART TV",JVC,1,Entry Level,1977,0,49.7,13,212,0,low
+311,64.0,62.25,40.0,44.82,Samsung Galaxy Fit 3 Pink Gold,Samsung,6,Low,1954,0,49.7,13,212,0,low
+342,62.0,61.25,90.0,116.46,HUAWEI Freeclip Black & Free HUAWEI Health Scale,Huawei,7,Low,2044,0,49.7,13,212,0,low
+415,62.0,63.5,490.0,538.95,Oculus Quest 2 — Advanced All-In-One Virtual Reality Headset — 256 GB,Meta,8,Mid Tier,2155,0,49.7,13,212,0,low
+232,63.0,62.75,10.0,13.34,Insta360 GO 3 Lens Guard,Insta360,4,Low,2045,0,49.6,13,212,0,low
+338,65.0,60.75,10.0,12.57,Sony Headphone Black MDR-ZX110APBZE,Sony,7,Low,2031,0,49.6,13,212,0,low
+402,76.0,58.5,50.0,61.67,JVC RD-N327 CD Player with radio FM White Colour,JVC,7,Low,1933,0,49.6,13,212,0,low
+169,71.0,58.25,30.0,36.29,Logitech G402 Hyperion Fury FPS Gaming Mouse,Logitech,2,Low,2012,0,49.5,13,211,0,low
+49,65.0,60.5,90.0,104.91,Hisense 32A4G 32'' HD Ready Smart TV,Hisense,1,Low,1976,0,49.4,13,211,0,low
+47,64.0,61.5,110.0,131.68,Samsung UA32T5300AUXKE 32'' HD Ready Smart TV,Samsung,1,Low,1938,0,49.3,13,211,0,low
+137,70.0,60.0,100.0,115.86,"SAMSUNG ESSENTIAL 24"" S3 S30GD FHD MONITOR",Samsung,2,Low,1941,0,49.3,13,211,0,low
+156,58.0,56.75,110.0,142.35,Baseus Working Station Multi-Func Type-C Hub Adapt Cahub-Bg0g,Baseus,2,Low,2108,0,49.3,13,211,0,low
+219,50.0,53.0,90.0,118.69,Pioneer VREC-H120Sc Car Dashcam,Pioneer,4,Low,2046,0,49.3,13,211,0,low
+330,66.0,61.5,60.0,70.12,Huawei Watch Fit 2 Active Edition Pink,Huawei,6,Low,1810,0,49.3,13,211,0,low
+198,63.0,59.5,30.0,42.81,Baseus Aequr DS10 Mini Soundbar Cluster Black A20054402111-00,Baseus,3,Low,2085,0,49.2,13,210,0,low
+213,77.0,63.25,110.0,153.68,Hisense HS212 Sound Bar,Hisense,3,Entry Level,2124,0,49.2,13,210,0,low
+214,65.0,58.75,200.0,274.96,Sonos Ray Optical/WiFi Smart Soundbar White (S36),Sonos,3,Entry Level,2052,0,49.2,13,210,0,low
+390,65.0,60.75,110.0,134.92,Sony BT Speaker Black SRS-XE200/BCE,Sony,7,Low,1922,0,49.1,13,210,0,low
+244,59.0,60.0,50.0,67.93,Insta360 ONE RS Dive Case For 4K Boost Lens,Insta360,4,Low,1941,0,49.0,13,209,0,low
+371,56.0,57.0,60.0,76.18,Baseus Aequr GH02 Gaming Wireless Headphones White Wireless Headphone A00050800211-00,Baseus,7,Low,2063,0,49.0,13,209,0,low
+393,57.0,60.5,40.0,47.28,Sony BT Speakers Black SRS-XB13/BC,Sony,7,Low,2021,0,49.0,13,209,0,low
+33,55.0,57.75,110.0,128.38,Philips 32PHT6509/98 32'' HD Ready Smart Led TV,Philips,1,Low,1938,0,48.9,13,209,0,low
+53,57.0,56.25,220.0,264.32,Samsung TU43CU7105KXXC 43'' Led TV,Samsung,1,Entry Level,1867,0,48.9,13,209,0,low
+135,65.0,58.75,230.0,277.14,"LENOVO LEGION R27i-90 27"" FHD 180Hz GAMING MONITOR",Lenovo,2,Entry Level,1976,0,48.9,13,209,0,low
+165,59.0,60.5,20.0,24.17,RICO USB-C Hub 8-in-1,RICO,2,Low,1975,0,48.9,13,209,0,low
+439,65.0,60.0,50.0,74.85,Philips Opal Blenders,Philips,10,Low,2023,0,48.9,13,209,0,low
+446,53.0,59.75,200.0,271.22,Ninja Foodi Power Nutri Blender 3-in-1 with Smart Torque & Auto-iQ 1200W - CB350UK,Ninja Kitchen,10,Entry Level,2080,0,48.9,13,209,0,low
+146,61.0,55.75,30.0,37.92,Baseus Metal Gleam Series 7-Port Hub Space Grey (Hdmi4k@60hz-1+Usb3.0+Pd+Sd/Tf) B00030708811-00,Baseus,2,Low,1944,0,48.8,13,209,0,low
+264,64.0,59.75,160.0,189.25,Samsung Galaxy A16 Black,Samsung,6,Entry Level,1819,0,48.8,13,209,0,low
+119,56.0,56.5,90.0,107.43,"Microsoft Surface Laptop SE 11.6"" Silver",Microsoft,2,Low,1972,0,48.7,13,208,0,low
+148,61.0,60.5,10.0,12.35,Baseus Slim Laptop Kickstand (2pcs) Silver Luzc000012,Baseus,2,Low,1846,0,48.7,13,208,0,low
+179,62.0,59.0,20.0,25.74,COOLER MASTER NOTEPAL U3 PLUS,Cooler Master,2,Low,2100,0,48.7,13,208,0,low
+319,68.0,57.0,40.0,47.24,Samsung Galaxy Fit 3 Silver,Samsung,6,Low,1980,0,48.7,13,208,0,low
+376,62.0,56.75,50.0,59.77,BUGANI BS12305 BRIEF BLACK GOLD,Bugani,7,Low,1922,0,48.7,13,208,0,low
+380,57.0,48.25,250.0,290.93,Monster Blaster V3.0 Black,Monster,7,Entry Level,2144,0,48.7,13,208,0,low
+461,61.0,59.75,100.0,141.58,Philips Daily Collection Induction cooker - stainless steel induction pot included,Philips,10,Low,1907,0,48.7,13,208,0,low
+356,53.0,54.5,30.0,37.34,Hifuture Futuretour Anc Headphone Black High Performance,Hifuture,7,Low,2028,0,48.6,13,208,0,low
+392,56.0,54.5,80.0,103.98,Sony SRS-XB23/CC BT SPEAKERS TAUPE,Sony,7,Low,1990,0,48.6,13,208,0,low
+48,58.0,61.75,110.0,131.76,Hisense 40A4G 40” FHD Smart Led TV,Hisense,1,Low,1957,0,48.5,13,207,0,low
+149,56.0,59.75,20.0,24.8,Cooler Master CM100 Gaming Mouse,Cooler Master,2,Low,1871,0,48.5,13,207,0,low
+174,66.0,57.0,20.0,24.5,HP 230 Wireless Keyboard English - Black,HP,2,Low,1919,0,48.5,13,207,0,low
+305,59.0,56.75,130.0,142.85,Samsung Tab A9 GRAY,Samsung,6,Low,2064,0,48.5,13,207,0,low
+351,58.0,54.5,200.0,245.18,Sony Headphone Black WH-1000XM4/BME,Sony,7,Entry Level,1938,0,48.5,13,207,0,low
+366,53.0,62.0,60.0,71.3,Logitech G432 7.1 Wired Gaming Headset,Logitech,7,Low,1975,0,48.5,13,207,0,low
+379,55.0,57.25,50.0,60.34,Hifuture Ripple Blue,Hifuture,7,Low,1915,0,48.5,13,207,0,low
+199,57.0,57.75,80.0,109.73,Samsung HW-C400/ZA Sound Bar,Samsung,3,Low,2060,0,48.4,13,207,0,low
+207,51.0,55.25,120.0,157.46,Samsung HW-C450/ZA Sound Bar,Samsung,3,Entry Level,1827,0,48.4,13,207,0,low
+422,56.0,59.0,90.0,124.13,Philips 1000 series Airfryer 1000 series 4.2L,Philips,10,Low,1892,0,48.4,13,207,0,low
+182,56.0,55.5,10.0,12.66,Mi Dual Mode Wireless Mouse Silent Edition (Black),Xiaomi,2,Low,2045,0,48.3,13,207,0,low
+185,56.0,57.25,10.0,12.79,Logitech MK120 US INTL Keyboard and Mouse Combo,Logitech,2,Low,2184,0,48.3,13,207,0,low
+261,65.0,58.0,50.0,65.68,EZVIZ Wirefree Video Door Bell With Chime,EZVIZ,5,Low,2010,0,48.3,13,207,0,low
+360,71.0,62.5,120.0,155.58,Monster Persona Wireless Headphones,Monster,7,Entry Level,2024,0,48.3,13,207,0,low
+368,66.0,53.5,20.0,25.83,Baseus Encok Cz11 Wired Earphones Moon White A00164300213-Z1,Baseus,7,Low,2023,0,48.3,13,207,0,low
+388,48.0,60.5,50.0,63.87,Monster S310 BT Speaker,Monster,7,Low,1987,0,48.3,13,207,0,low
+399,49.0,56.0,140.0,167.43,Sonos Roam Portable Smart Speaker - Black (S27),Sonos,7,Entry Level,1937,0,48.3,13,207,0,low
+117,59.0,62.5,250.0,297.7,LENOVO IdeaPad S100 Intel® Celeron® N4020 82V700KAUE,Lenovo,2,Entry Level,2043,0,48.2,13,206,0,low
+161,61.0,59.25,30.0,37.87,Samsung WIS09ABGN Wireless Adaptor,Samsung,2,Low,1924,0,48.2,13,206,0,low
+170,50.0,62.0,50.0,64.39,Logitech G502 Hero High Performance Gaming Mouse,Logitech,2,Low,2064,0,48.2,13,206,0,low
+171,53.0,54.25,10.0,12.24,Logitech M171 Wireless Mouse - Blue,Logitech,2,Low,2079,0,48.2,13,206,0,low
+258,61.0,58.75,10.0,14.21,Baseus T2 Pro Smart Device Tracker White Fmtp000002,Baseus,5,Low,1934,0,48.2,13,206,0,low
+322,76.0,63.25,200.0,227.74,Huawei Watch GT6 41MM Gold Milanese,Huawei,6,Entry Level,1956,0,48.2,13,206,0,low
+369,58.0,52.5,20.0,25.42,Philips Headphones In-Ear With Mic SHE3555BK,Philips,7,Low,2093,0,48.2,13,206,0,low
+397,53.0,61.0,110.0,131.24,JBL Flip 6 Red,JBL,7,Low,2025,0,48.1,13,206,0,low
+155,55.0,59.0,10.0,11.64,Baseus F01a Wireless Mouse Frosted Gray B01055502833-00,Baseus,2,Low,1969,0,48.0,12,204,0,low
+164,59.0,57.75,10.0,11.54,Coolermaster Mousepad Bloody Gaming RGB MP-50RS,Cooler Master,2,Low,2044,0,48.0,12,204,0,low
+173,61.0,57.0,10.0,12.87,Targus W620 Wireless 4-Key Blue Trace Mouse Black AMW50EU,Targus,2,Low,1923,0,48.0,12,204,0,low
+216,51.0,50.0,170.0,214.66,Pioneer SBX-301 Sound Bar,Pioneer,3,Entry Level,1926,0,48.0,12,204,0,low
+241,62.0,58.25,40.0,52.41,Insta360 X3 Lens Cap,Insta360,4,Low,2017,0,48.0,12,204,0,low
+353,74.0,56.0,60.0,71.58,Huawei FreeBuds 7i Black,Huawei,7,Low,1975,0,48.0,12,204,0,low
+373,64.0,62.25,120.0,155.95,BUGANI BS12306 REFORM BLACK,Bugani,7,Entry Level,1917,0,48.0,12,204,0,low
+407,54.0,59.5,50.0,62.42,JVC RD-N327 CD Player with radio FM Black Colour,JVC,7,Low,1826,0,48.0,12,204,0,low
+13,66.0,55.0,230.0,267.53,"Hisense 50A6N 50"" 4K Smart Led TV",Hisense,1,Entry Level,2033,0,47.9,12,204,0,low
+17,55.0,62.75,160.0,192.1,Hisense 32A5NQ 32” Qled FHD smart TV,Hisense,1,Entry Level,1963,0,47.9,12,204,0,low
+447,50.0,61.0,100.0,138.82,Ninja Food Processor with Auto-IQ BN650UK,Ninja Kitchen,10,Low,1932,0,47.9,12,204,0,low
+144,63.0,56.5,200.0,254.1,"COOLER MASTER MONITOR GM27-FFS 27"" FHD 165Hz",Cooler Master,2,Entry Level,1991,0,47.8,12,204,0,low
+217,61.0,55.5,120.0,150.69,Samsung HW-T450/XA AV Receiver,Samsung,3,Entry Level,1880,0,47.8,12,204,0,low
+428,61.0,58.25,200.0,269.01,Philips Airfryer 5000 Series XXL Connected,Philips,10,Entry Level,1985,0,47.8,12,204,0,low
+430,67.0,57.0,150.0,198.7,Philips Airfryer 3000 Series L Compact Airfryer,Philips,10,Entry Level,2004,0,47.8,12,204,0,low
+433,62.0,60.25,170.0,243.7,Ninja CRISPi 4-in-1 Portable Glass Air Fryer - Sage Green - Family Set,Ninja Kitchen,10,Entry Level,1924,0,47.8,12,204,0,low
+9,72.0,59.25,140.0,156.93,"Hisense 40A4N 40"" FHD Smart Led TV",Hisense,1,Entry Level,1967,0,47.7,12,203,0,low
+167,65.0,59.75,10.0,11.94,Logitech MK120 US INTL Keyboard and Mouse Combo,Logitech,2,Low,1918,0,47.7,12,203,0,low
+218,67.0,58.75,110.0,147.87,Samsung HW-B450/XA AV Receiver,Samsung,3,Low,1963,0,47.7,12,203,0,low
+231,60.0,58.25,20.0,28.66,Insta360 GO 3 Carry Case,Insta360,4,Low,1911,0,47.7,12,203,0,low
+375,64.0,58.5,200.0,237.37,BUGANI BS12302 BOOST MAX BLACK,Bugani,7,Entry Level,1977,0,47.7,12,203,0,low
+378,54.0,56.5,20.0,24.86,Hifuture Altus Military Green,Hifuture,7,Low,1906,0,47.7,12,203,0,low
+413,57.0,59.25,70.0,75.95,PS5 DUAL SENSE WIRELESS CONTROLLER WHITE,Sony,8,Low,1984,0,47.7,12,203,0,low
+151,64.0,58.5,10.0,12.06,Baseus Lite Series 4-Port USB-A Hub Adapter Black (USB-A To USB 3.0*4) 25cm Wkqx030001,Baseus,2,Low,2022,0,47.6,12,203,0,low
+168,55.0,59.75,20.0,23.43,Logitech G102 LIGHTSYNC RGB 6 Gaming Mouse Blue,Logitech,2,Low,1972,0,47.6,12,203,0,low
+238,60.0,58.0,10.0,13.56,Insta360 X3 Sticky Lens Guards,Insta360,4,Low,1954,0,47.6,12,203,0,low
+257,64.0,57.75,50.0,69.02,EZVIZ Smart Security Light + Camera 4mp CS-LC3,EZVIZ,5,Low,1967,0,47.6,12,203,0,low
+344,56.0,55.5,90.0,105.63,HUAWEI Freeclip Black,Huawei,7,Low,1995,0,47.5,12,202,0,low
+8,66.0,59.25,230.0,259.48,Philips 50PUT7630/98 50'' UHD Smart Led TV,Philips,1,Entry Level,2088,0,47.4,12,202,0,low
+189,53.0,54.5,20.0,25.3,COOLER MASTER MP511 GAMING MOUSE PAD XL,Cooler Master,2,Low,2024,0,47.4,12,202,0,low
+304,49.0,54.75,130.0,152.74,Samsung Tab A9 Dark Blue,Samsung,6,Entry Level,1899,0,47.4,12,202,0,low
+328,53.0,62.5,140.0,154.21,Huawei Watch GT 5 Black 46mm,Huawei,6,Entry Level,1982,0,47.4,12,202,0,low
+103,72.0,59.5,200.0,250.43,ASUS ExpertBook Intel® Core™ i3-1315U C433TA-M3832S0C,Asus,2,Entry Level,1986,0,47.3,12,202,0,low
+246,64.0,59.75,20.0,26.72,Insta360 ONE RS/R Sticky Lens Guards for 360 Lens,Insta360,4,Low,1880,0,47.3,12,202,0,low
+247,63.0,58.0,20.0,25.04,Insta360 X3 Battery,Insta360,4,Low,1943,0,47.3,12,202,0,low
+348,65.0,57.25,10.0,11.68,Sony Headphone Black MDR-EX15APBZE,Sony,7,Low,1833,0,47.3,12,202,0,low
+377,65.0,56.25,50.0,59.37,BUGANI BS12305 BRIEF BLACK,Bugani,7,Low,2041,0,47.3,12,202,0,low
+71,60.0,54.25,8.0,9.56,Philips SWV5510 1.5M HDMI 2.0 Cable 4K,Philips,1,Low,2065,0,47.2,12,201,0,low
+239,49.0,51.0,10.0,13.22,Insta360 X3 Horizontal Action Mount,Insta360,4,Low,2047,0,47.2,12,201,0,low
+262,60.0,62.25,140.0,157.7,SAMSUNG GALAXY A17 4G 128GB BLACK,Samsung,6,Entry Level,1880,0,47.2,12,201,0,low
+321,53.0,59.5,40.0,45.1,Huawei Band 10 (Colour - Black),Huawei,6,Low,2028,0,47.2,12,201,0,low
+4,59.0,49.5,230.0,271.2,Samsung UE43U8000FUXMU 43'' Led TV,Samsung,1,Entry Level,1981,0,47.1,12,201,0,low
+187,50.0,53.5,30.0,34.79,Logitech G402 Hyperion Fury FPS Gaming Mouse,Logitech,2,Low,2004,0,47.1,12,201,0,low
+245,68.0,57.75,110.0,146.85,Saramonic Wireless Microphone Blink5 B2,Saramonic,4,Low,1990,0,47.1,12,201,0,low
+265,48.0,51.75,100.0,108.24,Samsung Galaxy A07 128GB Light Black,Samsung,6,Low,2040,0,47.1,12,201,0,low
+337,64.0,52.25,10.0,12.07,Jellico TS3s TWS Earphone White,Jellico,7,Low,1941,0,47.1,12,201,0,low
+181,49.0,54.25,20.0,23.07,COOLER MASTER MP511 GAMING MOUSE PAD XL,Cooler Master,2,Low,2002,0,47.0,12,200,0,low
+252,51.0,56.5,90.0,113.2,Mi Wireless Outdoor Security Camera 1080p Set,Xiaomi,5,Low,1991,0,47.0,12,200,0,low
+308,61.0,61.5,170.0,193.87,Samsung Galaxy Watch FE 40mm Pink Gold,Samsung,6,Entry Level,1932,0,47.0,12,200,0,low
+323,53.0,59.0,30.0,34.04,Huawei Band 8 Midnight (Colour - Black),Huawei,6,Low,1923,0,47.0,12,200,0,low
+154,48.0,53.5,40.0,48.54,COOLER MASTER MM311 WIRELESS MOUSE BLACK,Cooler Master,2,Low,1975,0,46.9,12,200,0,low
+160,54.0,54.0,15.0,17.59,Baseus Ingenuity OTG Adaptor Type-C To USB - A 3.1 Blue Zjjq000003,Baseus,2,Low,1993,0,46.9,12,200,0,low
+237,46.0,49.5,10.0,12.86,Insta360 GO 3 Magnet Pendant,Insta360,4,Low,2076,0,46.9,12,200,0,low
+320,55.0,60.5,40.0,44.76,Huawei Band 10 (Colour - PINK),Huawei,6,Low,1971,0,46.9,12,200,0,low
+325,61.0,59.25,90.0,102.2,Huawei Watch GT 4 41mm White Leather,Huawei,6,Low,2026,0,46.9,12,200,0,low
+335,52.0,51.5,20.0,24.25,BUGANI BH21019 FREE B11 BLACK,Bugani,7,Low,2006,0,46.9,12,200,0,low
+215,55.0,57.25,80.0,100.02,Blaupunkt SBW-300W Wireless Soundbar System,Blaupunkt,3,Low,2129,0,46.8,12,200,0,low
+235,55.0,59.25,40.0,50.75,Insta360 GO 3 ND Filter Set,Insta360,4,Low,2019,0,46.8,12,200,0,low
+277,51.0,58.75,120.0,140.2,Huawei Nova Y63 Silver,Huawei,6,Low,2087,0,46.8,12,200,0,low
+404,71.0,59.0,140.0,171.47,Hisense HA350 Mini HiFI 50 X 2 W,Hisense,7,Entry Level,2151,0,46.8,12,200,0,low
+159,54.0,53.5,30.0,37.98,COOLER MASTER MP511 GAMING MOUSE PAD XXL,Cooler Master,2,Low,1962,0,46.7,12,199,0,low
+163,60.0,56.0,20.0,25.47,Coolermaster Mousepad Bloody Gaming RGB MP-80N,Cooler Master,2,Low,1988,0,46.7,12,199,0,low
+423,59.0,60.25,120.0,162.08,Philips Airfryer 3000 Series L Single Pot,Philips,10,Entry Level,2004,0,46.7,12,199,0,low
+236,65.0,56.5,30.0,43.22,Insta360 Dash Cam Mount,Insta360,4,Low,1939,0,46.6,12,199,0,low
+279,50.0,58.5,120.0,136.08,Huawei Nova Y63 Black,Huawei,6,Low,2043,0,46.6,12,199,0,low
+50,48.0,57.5,120.0,144.05,"JVC LT-50N795M 50"" UHD SMART TV",JVC,1,Low,2058,0,46.5,12,198,0,low
+242,39.0,56.0,40.0,57.01,Insta360 GO 3 Dive Case,Insta360,4,Low,1863,0,46.5,12,198,0,low
+256,54.0,55.5,50.0,64.44,EZVIZ H9c Dual Dual-Lens Pan & Tilt (4 MP outdoor),EZVIZ,5,Low,2030,0,46.5,12,198,0,low
+278,52.0,56.5,140.0,165.59,Huawei Nova Y73 Blue,Huawei,6,Entry Level,1937,0,46.5,12,198,0,low
+27,57.0,58.5,230.0,269.16,Toshiba 43C350MN 43” 4K smart Led TV,Toshiba,1,Entry Level,2061,0,46.4,12,198,0,low
+186,46.0,55.0,20.0,23.96,Logitech G102 LIGHTSYNC RGB 6 Gaming Mouse Blue,Logitech,2,Low,1943,0,46.4,12,198,0,low
+327,63.0,59.25,160.0,188.89,Huawei Watch GT 5 Gold 41mm,Huawei,6,Entry Level,1927,0,46.4,12,198,0,low
+357,62.0,57.5,30.0,34.95,Huawei FreeBuds SE 3 Beige,Huawei,7,Low,2026,0,46.4,12,198,0,low
+150,41.0,48.75,30.0,36.62,Baseus K01a Wireless Tri-Mode Keyboard Gray B00955503833-00,Baseus,2,Low,2011,0,46.3,12,198,0,low
+193,53.0,53.5,60.0,81.48,Sony DAV-TZ140 DVD Home Theatre 5.1,Sony,3,Low,1754,0,46.3,12,198,0,low
+210,58.0,59.75,120.0,155.99,Samsung HW-A450 / XA AV Receiver,Samsung,3,Entry Level,2053,0,46.3,12,198,0,low
+329,56.0,53.75,140.0,163.94,Huawei Watch GT 5 Blue 41mm,Huawei,6,Entry Level,2000,0,46.3,12,198,0,low
+349,70.0,55.5,40.0,50.76,Sony Headphone Black WH-CH520/BZ,Sony,7,Low,2045,0,46.3,12,198,0,low
+361,51.0,58.75,90.0,107.67,Monster Champion Wireless Headphones,Monster,7,Low,2029,0,46.3,12,198,0,low
+362,53.0,57.0,70.0,83.84,Sony Headphone Orange WF-C500/DZE,Sony,7,Low,2090,0,46.3,12,198,0,low
+398,64.0,58.25,230.0,292.01,Sonos Era 100 Smart WiFi Speaker - Black S39,Sonos,7,Entry Level,2047,0,46.3,12,198,0,low
+462,56.0,55.0,100.0,133.4,Philips 5000 Series Philips Digital Rice Cooker,Philips,10,Low,2055,0,46.3,12,198,0,low
+54,55.0,61.25,190.0,219.15,Samsung UA43AU7000UXKE/UA43CU7000UXKE 43'' Led TV,Samsung,1,Entry Level,2073,0,46.2,12,197,0,low
+227,54.0,50.0,140.0,184.16,Pioneer VREC-H520Dc Car Dashcam,Pioneer,4,Entry Level,1965,0,46.2,12,197,0,low
+332,61.0,57.75,60.0,68.89,Huawei Watch Fit 2 Active Edition Blue,Huawei,6,Low,1933,0,46.2,12,197,0,low
+445,67.0,58.0,180.0,261.42,Ninja 3-in-1 Food Processor with Auto-IQ BN800UK,Ninja Kitchen,10,Entry Level,1999,0,46.2,12,197,0,low
+7,56.0,56.75,200.0,235.6,Philips 43PUT7630/98 43'' UHD Smart Led TV,Philips,1,Entry Level,2024,0,46.1,12,197,0,low
+55,55.0,53.0,150.0,182.15,Xiaomi L43M6-6AEU 43” 4k smart TV,Xiaomi,1,Entry Level,1951,0,46.1,12,197,0,low
+67,55.0,54.5,30.0,36.34,Baseus Meteorite Shimmer Wireless Display Adapter,Baseus,1,Low,2005,0,46.1,12,197,0,low
+221,61.0,55.0,70.0,89.08,Canyon CND-DVR40 Car Video Recorder,Canyon,4,Low,2076,0,46.1,12,197,0,low
+313,50.0,60.75,160.0,185.33,Huawei Watch Fit 4 Pro Green,Huawei,6,Entry Level,2112,0,46.1,12,197,0,low
+372,47.0,57.0,40.0,49.97,Baseus Aequr VO20 Portable Wireless Speaker Black A20067900117-00,Baseus,7,Low,2053,0,46.1,12,197,0,low
+172,56.0,51.5,20.0,23.44,Logitech G102 LIGHTSYNC RGB 6 Gaming Mouse Black,Logitech,2,Low,1988,0,46.0,12,196,0,low
+194,58.0,52.0,80.0,101.11,Sony SA-D20 Home Theatre 2.1 channel 60W RMS power,Sony,3,Low,1936,0,46.0,12,196,0,low
+263,55.0,53.5,150.0,174.46,Samsung Galaxy A17 5G Gray,Samsung,6,Entry Level,2080,0,46.0,12,196,0,low
+358,42.0,53.25,90.0,113.39,Monster Clear Talk Clarity 102,Monster,7,Low,1987,0,46.0,12,196,0,low
+427,51.0,57.5,80.0,111.88,Philips 1000 series Airfryer 1000 series 4.2L,Philips,10,Low,1899,0,46.0,12,196,0,low
+68,56.0,49.25,10.0,12.11,Baseus Cafule 4khdmi Adapter Cable 5m Black Cadklf-H01,Baseus,1,Low,1887,0,45.9,12,196,0,low
+255,51.0,53.0,40.0,52.43,EZVIZ H3c Wi-Fi Smart Home Camera (5mp),EZVIZ,5,Low,1901,0,45.9,12,196,0,low
+143,52.0,54.0,140.0,162.41,Xiaomi Desktop Monitor 27'' EU,Xiaomi,2,Entry Level,1951,0,45.8,12,196,0,low
+162,60.0,53.0,15.0,17.8,Coolermaster Mousepad Bloody X-Thin B-088S,Cooler Master,2,Low,1920,0,45.8,12,196,0,low
+166,48.0,54.25,20.0,25.51,Logitech M350S Pebble 2 Bluetooth Mouse Graphite,Logitech,2,Low,2126,0,45.8,12,196,0,low
+284,52.0,53.0,120.0,134.84,Samsung Galaxy A15 Yellow,Samsung,6,Low,2080,0,45.8,12,196,0,low
+314,68.0,59.25,190.0,216.17,Huawei Watch GT6 46MM Green,Huawei,6,Entry Level,1760,1,45.8,12,196,0,low
+334,47.0,51.5,10.0,12.95,Sony Headphone White MDR-ZX110APWZE,Sony,7,Low,1994,0,45.8,12,196,0,low
+395,58.0,53.5,40.0,46.43,Google Nest Mini 2nd Generation Charcoal Chalk,Google,7,Low,1945,0,45.8,12,196,0,low
+432,70.0,57.0,180.0,268.46,Ninja MAX 6-in-1 Dual Zone Air Fryer 9.5L – Cyber Space DZ400UKCYD,Ninja Kitchen,10,Entry Level,2038,0,45.8,12,196,0,low
+56,62.0,56.25,230.0,273.99,Hisense 50A6H-50A53FXVT 50'' 4K Smart TV,Hisense,1,Entry Level,2013,0,45.7,12,195,0,low
+441,64.0,55.25,210.0,276.66,Philips 7000 Series High speed blender,Philips,10,Entry Level,1930,0,45.7,12,195,0,low
+208,48.0,52.0,190.0,273.28,Hisense AX3100G 3.1 Channel 280W Sound Bar With Subwoofer,Hisense,3,Entry Level,2044,0,45.6,12,195,0,low
+420,54.0,59.25,180.0,260.34,Philips 2000 Series Airfryer 2000 series 4.2L (Silver),Philips,10,Entry Level,1964,0,45.5,12,194,0,low
+147,44.0,56.0,10.0,11.58,Baseus Slim Laptop Kickstand (2pcs) Grey Luzc000013,Baseus,2,Low,2092,0,45.4,12,194,0,low
+195,53.0,57.0,120.0,164.39,"Philips TAB5309/10 Soundbar 2.1, 240W",Philips,3,Entry Level,2046,0,45.4,12,194,0,low
+352,71.0,55.0,60.0,73.98,Huawei FreeBuds 7i Pink,Huawei,7,Low,1964,0,45.4,12,194,0,low
+370,55.0,56.75,20.0,23.3,Hifuture Futuremate Headphone Black Open Ear,Hifuture,7,Low,2225,0,45.4,12,194,0,low
+243,53.0,56.25,10.0,14.19,Insta360 ONE RS Lens Cap For 360 Lens,Insta360,4,Low,2036,0,45.3,12,194,0,low
+300,52.0,57.0,110.0,121.21,"Samsung Galaxy Tab A7 Lite (8.7"", LTE)",Samsung,6,Low,1986,0,45.3,12,194,0,low
+70,51.0,54.75,20.0,22.84,Fracarro LP45F UHF Antenna,Fracarro,1,Low,1968,0,45.2,12,193,0,low
+354,59.0,53.25,50.0,63.71,JBL Quantum 100M2 Headphone Black,JBL,7,Low,1964,0,45.2,12,193,0,low
+384,59.0,55.25,50.0,63.64,JBL Clip 5 Bluetooth Speaker Squad,JBL,7,Low,2071,0,45.2,12,193,0,low
+396,51.0,51.0,70.0,86.99,Hifuture Gravity Blue,Hifuture,7,Low,1896,0,45.2,12,193,0,low
+317,47.0,58.5,220.0,251.71,Samsung Galaxy Watch 7 44mm Green,Samsung,6,Entry Level,2108,0,45.1,12,193,0,low
+346,57.0,55.25,70.0,90.59,Huawei FreeBuds 7i Pink,Huawei,7,Low,2019,0,45.1,12,193,0,low
+364,54.0,54.5,50.0,57.87,Philips Wireless Hi-Fi Headphone SHC5200/10,Philips,7,Low,2095,0,45.1,12,193,0,low
+30,51.0,50.5,250.0,299.54,Xiaomi TV A 43 2026,Xiaomi,1,Entry Level,1930,0,45.0,12,192,0,low
+240,52.0,50.75,40.0,54.41,Saramonic Cam Mic,Saramonic,4,Low,1932,0,45.0,12,192,0,low
+259,57.0,52.5,60.0,85.96,Xiaomi Smart Sensor Set,Xiaomi,5,Low,2091,0,45.0,12,192,0,low
+365,66.0,55.0,40.0,47.78,Huawei Freebuds SE4 ANC White,Huawei,7,Low,1989,0,45.0,12,192,0,low
+391,56.0,57.25,80.0,100.49,Monster Superstar S320 Black,Monster,7,Low,1968,0,45.0,12,192,0,low
+437,54.0,53.5,145.0,200.98,Philips 5000 Series Blender,Philips,10,Entry Level,2149,0,45.0,12,192,0,low
+69,54.0,52.0,20.0,23.55,Targus Laser Presentation Remote (EU) AMP13EU,Targus,1,Low,1939,0,44.9,12,192,0,low
+336,59.0,52.0,20.0,24.8,BUGANI BH21019 FREE B11 SKIN,Bugani,7,Low,1892,0,44.9,12,192,0,low
+280,54.0,49.75,170.0,184.59,Samsung Galaxy A25 Yellow,Samsung,6,Entry Level,2132,0,44.8,12,192,0,low
+316,66.0,56.25,190.0,223.26,Huawei Watch GT6 46MM Black,Huawei,6,Entry Level,1913,0,44.8,12,192,0,low
+374,57.0,52.0,130.0,158.97,BUGANI BS12303 BRIEF PRO BLUE ORANGE,Bugani,7,Entry Level,2089,0,44.8,12,192,0,low
+394,52.0,55.25,120.0,144.28,Sony SRS-XB33/BC BT SPEAKERS BLACK,Sony,7,Low,2017,0,44.8,12,192,0,low
+5,51.0,56.25,140.0,169.46,Philips 40PFT6509/98 40'' Led TV,Philips,1,Entry Level,1911,0,44.6,12,191,0,low
+315,47.0,57.0,230.0,265.75,Huawei Watch GT6 46MM Pro Sand,Huawei,6,Entry Level,1954,0,44.6,12,191,0,low
+52,57.0,58.0,140.0,167.82,Hisense 40A4H-40A33EAVT 40'' FHD Smart TV,Hisense,1,Entry Level,2019,0,44.5,12,190,0,low
+250,45.0,51.5,60.0,86.21,Xiaomi Outdoor Camera AW300,Xiaomi,5,Low,2071,0,44.5,12,190,0,low
+268,50.0,57.5,150.0,165.46,Samsung Galaxy A17 5G Black,Samsung,6,Entry Level,2113,0,44.5,12,190,0,low
+3,53.0,56.25,160.0,179.74,Samsung TU32H5005FKXXC 32'' Led TV,Samsung,1,Entry Level,2036,0,44.4,12,190,0,low
+406,49.0,58.25,190.0,237.27,Hisense HA450M Mini Hifi 180X2 W With Bluetooth,Hisense,7,Entry Level,2019,0,44.4,12,190,0,low
+312,56.0,58.5,220.0,240.39,Samsung Galaxy Watch 6- 44mm Silver,Samsung,6,Entry Level,1971,0,44.3,12,190,0,low
+355,43.0,54.25,20.0,24.45,Sony Headphone Taupe WI-C100/CZE,Sony,7,Low,2059,0,44.2,12,189,0,low
+460,60.0,55.25,115.0,166.8,Philips 3000 Series Philips Rice Cooker,Philips,10,Entry Level,1903,0,44.2,12,189,0,low
+299,49.0,56.0,160.0,173.17,"Huawei Matepad SE 11"" LTE + 128G",Huawei,6,Entry Level,1705,0,44.1,12,189,0,low
+331,52.0,57.0,80.0,86.99,Hifuture Aura Smart Watch Black Ladies Watch,Hifuture,6,Low,2116,0,44.1,12,189,0,low
+153,55.0,52.5,40.0,47.03,HP USB Type C® Travel Hub G2 - Black,HP,2,Low,2120,0,44.0,11,187,0,low
+298,49.0,56.25,130.0,144.6,Samsung Tab A9 SILVER,Samsung,6,Low,1962,0,44.0,11,187,0,low
+383,55.0,54.25,70.0,81.38,Hifuture Gravity Black,Hifuture,7,Low,1961,0,44.0,11,187,0,low
+434,59.0,56.75,120.0,169.67,Ninja Air Fryer MAX 6.2L AF170UK,Ninja Kitchen,10,Entry Level,1899,0,44.0,11,187,0,low
+310,54.0,50.75,220.0,261.84,Samsung Galaxy Watch 7 40mm Beige,Samsung,6,Entry Level,1945,0,43.9,11,187,0,low
+436,63.0,57.5,180.0,234.63,Ninja Foodi 4-in-1 Dual Zone Air Fryer 7.6L AF200UK,Ninja Kitchen,10,Entry Level,1888,0,43.9,11,187,0,low
+438,57.0,53.0,105.0,144.5,Philips 5000 Series Blender,Philips,10,Low,1767,0,43.7,11,186,0,low
+139,56.0,56.0,160.0,207.0,"Samsung 27"" Business monitor",Samsung,2,Entry Level,2077,0,43.6,11,186,0,low
+234,55.0,54.0,10.0,12.82,Insta360 GO 3 Fetch Stick,Insta360,4,Low,2011,0,43.5,11,185,0,low
+248,51.0,54.75,30.0,37.82,Insta360 X3 Fast Charge Hub,Insta360,4,Low,1929,0,43.5,11,185,0,low
+412,59.0,53.25,70.0,78.03,Sony DualSense Wireless Controller for PS5,Sony,8,Low,1886,0,43.4,11,185,0,low
+350,52.0,52.75,50.0,59.26,JBL Tune 520 Bluetooth Headphone Black,JBL,7,Low,1993,0,43.2,11,184,0,low
+440,54.0,53.75,98.0,131.09,Philips Series 5000 Blender Core,Philips,10,Low,1927,0,43.1,11,184,0,low
+249,44.0,54.5,90.0,118.01,Google Nest Hub 2nd Generation Chalk,Google,5,Low,2084,0,42.1,11,180,0,low
+175,44.0,48.25,20.0,24.42,COOLER MASTER MM711 LITE RGB GAMING MOUSE,Cooler Master,2,Low,2139,0,42.0,11,179,0,low
+15,47.0,49.75,110.0,126.4,"Hisense 32A4N 32"" HD Ready Smart Led TV",Hisense,1,Low,2120,0,41.7,11,178,0,low
+341,55.0,52.75,60.0,69.7,Baseus Eli Sport 1 Open-Ear Tws Earbuds White A00064400221-00,Baseus,7,Low,2070,0,41.4,11,177,0,low
+75,47.0,41.5,730.0,866.82,DELL 15 Platinum Silver Intel Core i7-1355U,Dell,2,High End,1877,0,35.4,9,151,0,low
+197,36.0,37.25,780.0,1046.07,"Philips TAFB1/98 Soundbar 7.1.2, 620W",Philips,3,High End,1975,0,33.4,9,143,0,low
+281,38.0,40.75,1450.0,1688.62,SAMSUNG GALAXY Z FOLD 7 BLACK 12GB+256GB,Samsung,6,High End,1922,0,33.4,9,143,0,low
+222,29.0,38.75,640.0,913.14,Canon EOS 250D (24 MP) Essential Travel Kit,Canon,4,High End,1926,0,33.0,9,141,0,low
+230,29.0,29.5,730.0,976.89,Canon EOS R100 + RF-S 18-45s + RTS 55-210s EU26,Canon,4,High End,1907,0,33.0,9,141,0,low
+271,36.0,35.75,1200.0,1415.99,Samsung Galaxy S25 Ultra Gray 12GB/512GB,Samsung,6,High End,1898,0,32.8,9,141,0,low
+87,43.0,37.25,1200.0,1535.96,HP VICTUS Ryzen 5-7640HS Mica Silver,HP,2,High End,1811,0,32.6,9,140,0,low
+43,38.0,36.75,700.0,845.96,Sony KD-65X75K 4K Smart Android Led Tv,Sony,1,High End,1966,0,32.5,9,139,0,low
+45,33.0,40.25,780.0,945.42,Hisense 85A7500WF 85'' 4K Smart TV,Hisense,1,High End,1981,0,32.5,9,139,0,low
+28,40.0,37.75,700.0,841.87,"Hisense 75U6K 75"" Qled Smart Tv",Hisense,1,High End,1862,0,32.4,9,139,0,low
+226,37.0,39.75,620.0,811.99,Insta360 ONE RS 1-Inch 360 Edition,Insta360,4,High End,1967,0,32.3,9,139,0,low
+81,30.0,37.0,940.0,1086.73,Acer Nitro V 15 Gaming Core i5-13420H ANV15-51-55AC,Acer,2,High End,1932,0,32.2,9,138,0,low
+109,35.0,35.75,1060.0,1346.86,Acer Nitro V 15 Gaming Core i7-13620H ANV15-51-79HH,Acer,2,High End,1853,0,32.2,9,138,0,low
+288,34.0,37.0,1090.0,1247.94,iPhone 15 Pro 512GB Blue Titanium,Apple,6,High End,1843,0,32.2,9,138,0,low
+401,38.0,34.25,780.0,988.42,Sony HCDSHAKEX30D Home Audio System,Sony,7,High End,1833,0,32.0,8,136,0,low
+102,42.0,39.0,1350.0,1638.6,HP VICTUS Core i7-14650HX Blue,HP,2,High End,1896,0,31.9,8,136,0,low
+85,38.0,36.0,750.0,926.5,Acer Aspire Spin 14 Core Ultra 5 Processor 115U,Acer,2,High End,1985,0,31.5,8,134,0,low
+65,34.0,39.25,1100.0,1258.92,LG 55 Inch Class OLED B4 4K Smart TV 2024,LG,1,High End,1988,0,31.4,8,134,0,low
+276,32.0,32.25,930.0,1041.65,Samsung Galaxy Z Fold 5 Black 512GB,Samsung,6,High End,1879,0,31.4,8,134,0,low
+295,36.0,38.0,1140.0,1260.75,SAMSUNG TAB S11 ULTRA 5G GRAY SM-X936BZAAAFA,Samsung,6,High End,1887,0,31.3,8,134,0,low
+452,29.0,35.75,600.0,894.15,Ninja Luxe Café Premier Espresso Machine - Cyber Space ES601UKCY,Ninja Kitchen,10,High End,1912,0,31.3,8,134,0,low
+86,34.0,36.5,650.0,812.22,Acer Aspire 3 Intel Core i7-1255U,Acer,2,High End,1897,0,31.2,8,133,0,low
+120,43.0,34.75,760.0,976.44,Acer Nitro An515 Intel Core i5-11400H,Acer,2,High End,1839,0,31.2,8,133,0,low
+131,35.0,36.5,930.0,1112.39,ASUS EXPERTCENTER P500MV i7 + VA24EHF MONITOR,Asus,2,High End,1855,0,31.2,8,133,0,low
+138,32.0,37.0,1140.0,1372.96,"SAMSUNG ODYSSEY G90XF 27"" 3D 4K MONITOR",Samsung,2,High End,1882,0,31.2,8,133,0,low
+223,38.0,36.25,730.0,975.46,Nikon Z30 Kit 16-50 Mirrorless Camera,Nikon,4,High End,1864,0,31.1,8,133,0,low
+80,32.0,33.5,920.0,1125.56,Acer Aspire Spin 14 Core 7 Processor 150U,Acer,2,High End,1854,0,31.0,8,132,0,low
+124,30.0,34.5,1700.0,1994.7,"LG gram Pro 16 Inch, Thin and Lightweight Laptop, Windows 11 Home, Intel Ultra 7, 16GB RAM, 1TB",LG,2,High End,1859,0,31.0,8,132,0,low
+228,34.0,35.25,680.0,909.83,Canon EOS R50 BK + RTS 18-45 S EU26 Mirrorless,Canon,4,High End,1897,0,31.0,8,132,0,low
+291,40.0,35.5,1080.0,1216.35,Apple iPhone Air 256GB,Apple,6,High End,2014,0,31.0,8,132,0,low
+448,28.0,38.75,750.0,990.95,Ninja Luxe Café Pro Series ES701UK,Ninja Kitchen,10,High End,1891,0,30.8,8,132,0,low
+274,37.0,35.25,1200.0,1325.42,Samsung Galaxy S25 Ultra Titanium Silverblue 12GB/512GB,Samsung,6,High End,2012,0,30.7,8,131,0,low
+456,42.0,37.5,1050.0,1458.16,Philips Series 2300 Fully automatic espresso machine,Philips,10,High End,1885,0,30.7,8,131,0,low
+112,35.0,33.75,780.0,926.86,HP 15 Core i7-1355U Natural Silver B0BP1EA,HP,2,High End,1889,0,30.6,8,131,0,low
+225,38.0,35.5,900.0,1231.51,Nikon Z 50 Nikkor Z DX 16-50mm,Nikon,4,High End,1854,0,30.6,8,131,0,low
+282,32.0,36.75,880.0,1011.52,Samsung Galaxy Z Flip 6 256 GB Silver,Samsung,6,High End,1941,0,30.6,8,131,0,low
+132,29.0,33.75,780.0,998.14,ASUS EXPERTCENTER P500MV i5 + VA24EHF MONITOR,Asus,2,High End,1920,0,30.5,8,130,0,low
+212,30.0,35.0,790.0,1115.05,Sonos Arc Premium Smart Soundbar - Black (S19),Sonos,3,High End,1952,0,30.5,8,130,0,low
+455,21.0,36.5,1300.0,1744.34,Philips Series 3300 Fully automatic espresso machine - with Iced Coffee option,Philips,10,High End,1924,0,30.5,8,130,0,low
+134,38.0,32.5,930.0,1140.3,"LENOVO LEGION R45W-30 45"" DQHD PRO GAMING MONITOR",Lenovo,2,High End,1933,0,30.4,8,130,0,low
+290,30.0,34.0,720.0,801.09,Apple iPhone 16 128GB,Apple,6,High End,1876,0,30.4,8,130,0,low
+454,34.0,35.0,950.0,1396.43,Philips Philips 4300 Series Fully automatic espresso machines,Philips,10,High End,2010,0,30.4,8,130,0,low
+78,31.0,33.5,790.0,980.5,HP PAVILION X360 2-IN-1 Core i5 1335U,HP,2,High End,1753,0,30.3,8,130,0,low
+84,28.0,34.75,940.0,1182.48,Acer Nitro V 15 Gaming Core i5-13420H ANV15-51-55AC,Acer,2,High End,1922,0,30.3,8,130,0,low
+21,30.0,28.5,1560.0,1841.7,Samsung TQ85Q60DAUXXC QLED TV,Samsung,1,High End,1920,0,30.2,8,129,0,low
+275,41.0,36.0,830.0,949.47,SAMSUNG GALAXY Z FLIP 7 BLUE 12GB+256GB,Samsung,6,High End,1919,0,30.2,8,129,0,low
+110,34.0,32.25,780.0,988.7,Dell Inspiron 3530 Core i7 Black,Dell,2,High End,2007,0,30.1,8,129,0,low
+292,28.0,34.25,1170.0,1291.01,Apple iPhone 17 Pro 256GB,Apple,6,High End,1855,0,30.0,8,128,0,low
+450,39.0,35.0,600.0,886.8,Ninja Luxe Café Premier Espresso Machine ES601UK,Ninja Kitchen,10,High End,1917,0,30.0,8,128,0,low
+19,29.0,33.5,860.0,1005.1,Samsung TU75U8005FUXXC 75'' Led TV,Samsung,1,High End,1851,0,29.9,8,128,0,low
+63,33.0,31.75,1400.0,1588.72,LG 65 Inch Class OLED evo AI C5 4K Smart TV 2025,LG,1,High End,1919,0,29.8,8,128,0,low
+283,34.0,32.0,880.0,1049.67,Samsung Galaxy Z Flip 6 Green,Samsung,6,High End,1877,0,29.8,8,128,0,low
+286,21.0,33.0,1540.0,1827.73,SAMSUNG GALAXY Z FOLD 7 BLUE 12GB+512GB,Samsung,6,High End,1873,0,29.8,8,128,0,low
+94,36.0,32.75,780.0,897.6,HP Victus RYZ 7-784OHS (886P7EA/BH5),HP,2,High End,1963,0,29.7,8,127,0,low
+101,33.0,31.5,1200.0,1544.39,HP VICTUS Ryzen 5-7640HS Mica Silver,HP,2,High End,1826,0,29.6,8,127,0,low
+211,34.0,34.25,790.0,1047.46,Sonos Arc Premium Smart Soundbar - White (S19),Sonos,3,High End,1837,0,29.6,8,127,0,low
+82,40.0,36.0,750.0,946.01,Acer Aspire Spin 14 Core Ultra 5 Processor 115U,Acer,2,High End,1937,0,29.4,8,126,0,low
+115,28.0,33.5,1350.0,1661.87,HP VICTUS Core i7-14650HX Blue,HP,2,High End,1831,0,29.2,8,125,0,low
+122,40.0,36.25,1060.0,1355.15,Acer Nitro V 15 Gaming Core i7-13620H ANV15-51-79HH,Acer,2,High End,1856,0,29.1,8,125,0,low
+449,31.0,34.75,600.0,858.37,Ninja Luxe Café Premier Espresso Machine ES601UKGM,Ninja Kitchen,10,High End,1849,0,29.1,8,125,0,low
+25,27.0,29.5,1560.0,1887.76,Samsung TQ65S90DATXXC OLED Screen TV,Samsung,1,High End,1887,0,28.5,8,122,0,low
+98,33.0,35.5,780.0,981.67,HP 15 Core i7-1355U Natural Silver B0BP1EA,HP,2,High End,1742,0,28.4,8,122,0,low
+293,28.0,32.25,1310.0,1557.82,Apple iPhone 17 Pro Max 256GB,Apple,6,High End,1816,0,28.4,8,122,0,low
+273,29.0,29.0,840.0,979.28,Samsung Galaxy S25 Plus Mint,Samsung,6,High End,1875,0,28.1,8,121,0,low
+457,31.0,31.5,750.0,1126.97,Philips Series 1200 Fully automatic espresso machines,Philips,10,High End,1943,0,27.0,7,115,0,low
